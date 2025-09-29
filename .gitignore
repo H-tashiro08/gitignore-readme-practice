@@ -1,0 +1,11 @@
+# Python キャッシュ
+__pycache__/
+*.pyc
+
+# Java クラスファイル
+*.class
+
+# ログ・秘密・一時ファイル
+debug.log
+secret.txt
+tmp/
